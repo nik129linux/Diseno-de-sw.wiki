@@ -1,54 +1,47 @@
-# 🩺 Aplicación Web de Gestión de Citas Médicas
+# 🛡️ DataShield AI (Prevención de Fuga de Datos para LLMs)
 
 ## Descripción del Proyecto
 
-Este proyecto consiste en el desarrollo de una **plataforma web para la gestión integral de citas médicas**, orientada a optimizar la comunicación y coordinación entre **pacientes, médicos y administradores**.
+Este proyecto es un middleware de seguridad corporativa (DLP - Data Loss Prevention) para modelos de lenguaje.
 
-El sistema permite:
+- Interceptar los prompts de los empleados antes de que lleguen a una IA externa.
+- Sanitizar y enmascarar automáticamente datos confidenciales (correos electrónicos, tarjetas de crédito) usando Expresiones Regulares (Regex).
+- Registrar la auditoría de los intentos de envío de información sensible en una base de datos NoSQL.
+- Retornar la respuesta de la IA al empleado manteniendo un flujo de chat transparente.
 
-* **Registrar usuarios** (pacientes, médicos y administradores) con autenticación segura y gestión de sesiones.
-* **Agendar, modificar o cancelar citas médicas** de manera sencilla y en tiempo real.
-* **Visualizar la agenda médica** en diferentes vistas (diaria, semanal o mensual).
-* **Recibir notificaciones automáticas** sobre confirmaciones, cambios o recordatorios de citas.
-* **Gestionar la información médica y administrativa** desde un panel centralizado con control de roles y permisos.
-
-La aplicación busca ofrecer una experiencia **ágil, segura y transparente**, garantizando la eficiencia del proceso de atención médica y la reducción de tiempos de espera.
+La aplicación ofrece una experiencia ágil y segura sin violar políticas de ciberseguridad.
 
 ---
 
 ## Objetivo General
 
-Centralizar y digitalizar el proceso de gestión de citas médicas, mejorando la organización, la trazabilidad y la satisfacción de los pacientes mediante una interfaz moderna y funcional.
+Proteger la información confidencial de la empresa mediante la creación de un sistema intermediario automatizado que detecte, oculte y audite datos sensibles en los prompts enviados a modelos de lenguaje (LLMs) públicos.
 
 ---
 
 ## Funcionalidades Principales
 
-* Registro y autenticación de usuarios.
-* Gestión completa de citas médicas (agendar, modificar, cancelar).
-* Visualización de agenda médica (diaria, semanal, mensual).
-* Sistema de roles (Administrador, Médico, Paciente).
-* Panel de control para administración de usuarios y citas.
-* Envío de notificaciones automáticas por correo o dentro del sistema.
-* Seguridad en el manejo de datos personales y médicos.
+- Interfaz de chat estilo "ChatGPT" para los empleados.
+- Motor de detección de datos sensibles.
+- Enmascaramiento automático de los datos detectados.
+- Registro de logs de seguridad y auditoría en tiempo real.
+- Comunicación de backend con la API de OpenAI (o un mock/simulador).
 
 ---
 
 ## Documentación del Proyecto (SRS)
 
-Toda la documentación formal del sistema, incluyendo la **Especificación de Requerimientos de Software (SRS)**, **diagramas UML**, **wireframes** y **análisis del sistema**, está disponible en la **Wiki del proyecto**.
+La Especificación de Requerimientos de Software (SRS), las historias de usuario y los diagramas de arquitectura se encuentran divididos en las secciones laterales de la Wiki.
 
 ---
 
 ## Autor
 
-**Nicolás Casanova**
+**Nicolas Casanova**
 
 ---
 
 ## Información del Curso
 
-**Materia:** Ingeniería de Requisitos
-**Período Académico:** 2025-02
-
----
+- **Materia**: Diseño de Software
+- **Stack Tecnológico**: Java, Spring Boot, MongoDB
