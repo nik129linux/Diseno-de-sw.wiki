@@ -13,10 +13,10 @@ El sistema permite:
 
 La aplicación busca ofrecer una experiencia segura y confiable para el uso de IA corporativa, asegurando la protección de la información, la trazabilidad de los mensajes y la conformidad con estándares de seguridad.
 
-**Objetivo General**
+## **Objetivo General**
 Permitir el uso seguro de modelos de lenguaje en entornos corporativos, centralizando la detección y gestión de información sensible, y ofreciendo herramientas de auditoría para prevenir riesgos de fuga de datos.
 
-**Funcionalidades Principales**
+## **Funcionalidades Principales**
 
 * Intercepción y análisis de prompts antes de ser enviados a LLMs.
 * Motor de sanitización que aplica reglas de DLP (Data Loss Prevention) mediante expresiones regulares.
@@ -27,7 +27,7 @@ Permitir el uso seguro de modelos de lenguaje en entornos corporativos, centrali
 * Rendimiento optimizado (<200 ms para sanitización) garantizando experiencia de usuario fluida.
 * Arquitectura basada en Spring Boot con patrón MVC y persistencia en MongoDB.
 
-**Documentación del Proyecto (SRS)**
+## **Documentación del Proyecto (SRS)**
 Toda la documentación formal del sistema, incluyendo:
 
 * Especificación de Requerimientos de Software (RF y RNF)
@@ -38,7 +38,7 @@ Toda la documentación formal del sistema, incluyendo:
 
 está disponible en la Wiki del proyecto y lista para la presentación.
 
-**Autor**
+## **Autor**
 
 Nicolas Casanova
 
