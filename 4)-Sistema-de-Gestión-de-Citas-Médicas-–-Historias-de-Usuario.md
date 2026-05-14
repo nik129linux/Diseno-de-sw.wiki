@@ -1,55 +1,44 @@
 <p>Este índice enlaza cada historia de usuario (HU) con su issue correspondiente en GitHub.</p>
 
-## Autenticación y Sesiones
+## Autenticación y Control de Acceso
 
 | Emoji | ID | Título | Enlace |
 |-------|----|--------|--------|
-| 👤 | HU-01 | Registro de Usuarios | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/1) |
-| 🔐 | HU-02 | Inicio de Sesión | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/2) |
-| 🔐 | HU-03 | Gestión de Sesiones | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/3) |
-| 👋 | HU-04 | Mensaje de Bienvenida | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/4) |
-| ⚙️ | HU-07 | Gestión de Perfil Personal | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/7) |
+| 🔐 | HU-01 | Inicio de Sesión | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/1) |
+| 🔀 | HU-02 | Redirección basada en Rol | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/2) |
+| 🚪 | HU-03 | Cierre de Sesión y Expiración | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/3) |
 
-## Gestión de Usuarios y Datos Médicos
+## Funcionalidades del Empleado (Chat con LLM)
 
 | Emoji | ID | Título | Enlace |
 |-------|----|--------|--------|
-| 👥 | HU-05 | Gestión de Pacientes (Administrador) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/5) |
-| 👨‍⚕️ | HU-06 | Gestión de Médicos (Administrador) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/6) |
-| 📋 | HU-08A | Datos Médicos Adicionales (Registro) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/8) |
-| 👁️ | HU-08B | Datos Médicos Adicionales (Visualización) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/9) |
+| 💬 | HU-04 | Envío de Prompt y Recepción de Respuesta | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/4) |
+| 📜 | HU-05 | Historial de Conversaciones del Empleado | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/5) |
+| 🛡️ | HU-06 | Sanitización Transparente de Datos Sensibles | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/6) |
 
-## Gestión de Especialidades y Horarios
-
-| Emoji | ID | Título | Enlace |
-|-------|----|--------|--------|
-| 🏷️ | HU-09 | Gestión de Especialidades | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/10) |
-| ⏰ | HU-10 | Gestión de Turnos | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/11) |
-| 📅 | HU-11 | Asignación de Horarios | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/12) |
-
-## Gestión de Citas
+## Panel de Auditoría (Administrador de Seguridad)
 
 | Emoji | ID | Título | Enlace |
 |-------|----|--------|--------|
-| 🔍 | HU-12 | Consulta de Disponibilidad de Citas | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/13) |
-| 📝 | HU-13A | Reserva de Citas | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/14) |
-| 🔄 | HU-13B | Reprogramar o Cancelar Citas | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/15) |
-| 📋 | HU-14 | Gestión de Citas (Administrador) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/16) |
-| ❌ | HU-15 | Cancelación / Reprogramación por Usuario | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/17) |
-| 🔄 | HU-16 | Actualización de Estado de Cita | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/18) |
-| 🔎 | HU-17 | Filtrado y Orden de Citas | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/19) |
-| 📜 | HU-18 | Historial de Citas (Paciente) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/20) |
-| 📅 | HU-19 | Agenda Médica | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/21) |
-| 🔍 | HU-20 | Consulta General de Citas | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/22) |
-| ✅ | HU-21 | Confirmaciones de Cita | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/23) |
-| 🔔 | HU-22 | Notificaciones de Errores o Confirmaciones | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/24) 
-| 🔔 |HU-23 | Notificaciones de Recordatorios| [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/27)|
+| 📋 | HU-07 | Visualización del Registro de Auditoría | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/7) |
+| 🔍 | HU-08 | Filtrado del Log por Tipo de Dato Sensible | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/8) |
+| 👤 | HU-09 | Filtrado del Log por Usuario | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/9) |
+| 📅 | HU-10 | Filtrado del Log por Fecha | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/10) |
+| 📄 | HU-11 | Vista Detallada de una Interacción | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/11) |
+| 📥 | HU-12 | Exportación de Registros (PDF/CSV) | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/12) |
+| 📊 | HU-13 | Panel de Estadísticas de Detección | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/13) |
 
-
-
-## Reportes
+## Configuración de Políticas de Seguridad
 
 | Emoji | ID | Título | Enlace |
 |-------|----|--------|--------|
-| 📊 | HU-24 | Reportes Personales | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/25) |
-| 📈 | HU-25 | Reportes Generales (Administrador) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/26) |
+| ⚙️ | HU-14 | Gestión de Patrones de Detección (Activar/Desactivar Regex) | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/14) |
+| 🔗 | HU-15 | Configuración de la Conexión al LLM (API Key, Endpoint) | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/15) |
+
+## Notificaciones y Gestión de Usuarios
+
+| Emoji | ID | Título | Enlace |
+|-------|----|--------|--------|
+| 🔔 | HU-16 | Configuración de Alertas por Correo Electrónico | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/16) |
+| ✉️ | HU-17 | Recepción de Notificaciones de Alerta (Email) | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/17) |
+| 👥 | HU-18 | Gestión de Cuentas de Empleados (Admin) | [Ver Issue](https://github.com/tu-usuario/tu-repo/issues/18) |
